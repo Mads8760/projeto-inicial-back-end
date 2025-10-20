@@ -1,6 +1,7 @@
 // 1. Importamos a "caixa de ferramentas" do express
 const express = require("express");
 
+
 // 2. Criamos um "Palco Específico" (router) usando uma ferramenta do express
 const router = express.Router();
 
@@ -10,7 +11,7 @@ const porta = 3333;
 
 function mostraMulher(request, response) {
   response.json({
-    nome: 'Madelu Lopes',
+    nome: 'Madelu Lopes da Silva',
     imagem: 'https://avatars.githubusercontent.com/u/176135579?v=4',
     minibio: 'Desenvolvedora, Pesquisador e Cientista de dados'
   });
