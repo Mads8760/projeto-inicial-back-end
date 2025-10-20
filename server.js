@@ -1,10 +1,13 @@
 // Arquivo: server.js
 
+require('dotenv').config()
+
 const express = require("express")
 const rotasDasMulheres = require('./mulheres') // Importando a partitura
 
 const app = express()
 app.use(express.json()) // Contratando o tradutor
+const cors = require('cors')
 app.use(cors())
 const porta = 3333
 
